@@ -1,0 +1,69 @@
+@import 'abstracts/variables';
+@import 'abstracts/mixins';
+@import 'base/base';
+@import 'layout/grid';
+@import 'components/buttons';
+@import 'components/header';
+@import 'components/hero';
+@import 'components/departments';
+@import 'components/doctors';
+@import 'components/footer';
+
+
+@media (max-width: 992px) {
+    .header .nav ul {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 15px;
+    }
+
+    .header .nav li {
+        margin: 10px 0;
+    }
+
+    .hero .hero-content {
+        h1 {
+            font-size: 3em;
+        }
+        .tagline {
+            font-size: 1.2em;
+        }
+    }
+
+    .department-grid, .doctor-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+    }
+
+    .hero .hero-content {
+        h1 {
+            font-size: 2.5em;
+        }
+        .tagline {
+            font-size: 1em;
+        }
+    }
+
+    .department-grid, .doctor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctors .doctor-carousel-nav {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .hero .hero-content {
+        padding: 15px;
+    }
+}

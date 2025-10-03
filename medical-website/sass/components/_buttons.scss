@@ -1,0 +1,5 @@
+.view-more {
+    button {
+        @include button-style($primary-color, $white-color, 12px 25px);
+    }
+}
